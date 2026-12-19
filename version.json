@@ -1,3 +1,67 @@
 {
-  "Version": 1
+  "version": "0.1.0",
+  "minecraft": "26.3",
+  "fabric": "0.19.5",
+  "files": [
+    {
+      "path": "kubejs/client_scripts/placeholder.js",
+      "url": "https://raw.githubusercontent.com/Palxz/mahitocra/ae0302c659ac04d514fbceca1122a6d1af25f27a/pack/kubejs/client_scripts/placeholder.js",
+      "sha256": "01f75ce9657fd7bfd293b7662ba6d6d967b2ffd17c56108b445d1d4e807eb3e5",
+      "size": 81
+    },
+    {
+      "path": "kubejs/server_scripts/placeholder.js",
+      "url": "https://raw.githubusercontent.com/Palxz/mahitocra/ae0302c659ac04d514fbceca1122a6d1af25f27a/pack/kubejs/server_scripts/placeholder.js",
+      "sha256": "5634a37ee053970fd3cb25333c119ce1865fa93499db3852313596a090fd4c0e",
+      "size": 81
+    },
+    {
+      "path": "kubejs/startup_scripts/placeholder.js",
+      "url": "https://raw.githubusercontent.com/Palxz/mahitocra/ae0302c659ac04d514fbceca1122a6d1af25f27a/pack/kubejs/startup_scripts/placeholder.js",
+      "sha256": "af83bb16feab8007a5f0549f5286896ee8f0bfb82e1f8c7528e083e6f4c2830d",
+      "size": 82
+    },
+    {
+      "path": "mods/fabric-api-0.169.4+26.3.jar",
+      "url": "https://raw.githubusercontent.com/Palxz/mahitocra/ae0302c659ac04d514fbceca1122a6d1af25f27a/pack/mods/fabric-api-0.169.4+26.3.jar",
+      "sha256": "543fe0bcae4c7a43d49e711460523e3c4f6253a7c668a9f9b09288e90053d475",
+      "size": 1831392
+    },
+    {
+      "path": "mods/sodium-fabric-0.9.4+mc26.3.jar",
+      "url": "https://raw.githubusercontent.com/Palxz/mahitocra/ae0302c659ac04d514fbceca1122a6d1af25f27a/pack/mods/sodium-fabric-0.9.4+mc26.3.jar",
+      "sha256": "eaabe835d00c45d27fecdaeb41f4a1d8b2152882619f8732b0f4a8c79667462f",
+      "size": 1918734
+    },
+    {
+      "path": "mods/xaerominimap-fabric-26.3-26.6.3.jar",
+      "url": "https://raw.githubusercontent.com/Palxz/mahitocra/ae0302c659ac04d514fbceca1122a6d1af25f27a/pack/mods/xaerominimap-fabric-26.3-26.6.3.jar",
+      "sha256": "9c64b1a54878c656b487971419b261bd56932abf1265cc2ccd0af9496b9688ef",
+      "size": 2233178
+    },
+    {
+      "path": "mods/xaeroworldmap-fabric-26.3-1.47.3.jar",
+      "url": "https://raw.githubusercontent.com/Palxz/mahitocra/ae0302c659ac04d514fbceca1122a6d1af25f27a/pack/mods/xaeroworldmap-fabric-26.3-1.47.3.jar",
+      "sha256": "e38c243c589061288ce5be94b6deb5dc17db1daea8c1a4ff5f1ffbf633841580",
+      "size": 1488742
+    },
+    {
+      "path": "resourcepacks/VanillaTweaks_r928773_MC26.3.x.zip",
+      "url": "https://raw.githubusercontent.com/Palxz/mahitocra/ae0302c659ac04d514fbceca1122a6d1af25f27a/pack/resourcepacks/VanillaTweaks_r928773_MC26.3.x.zip",
+      "sha256": "9136c042feb58369b83af5be0f66fbfa4eb12c5f5661da843e05a168bde661ea",
+      "size": 2718615
+    },
+    {
+      "path": "mods/iris-fabric-1.12.3+mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/fvZhQOqk/iris-fabric-1.12.3%2Bmc26.3.jar",
+      "sha256": "b05f37e8820296bdfcedd79951bc2ed47703289a9c6752d41ec2b533423b15b9",
+      "size": 3233440
+    },
+    {
+      "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+      "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+      "sha256": "f40440916515ce17ce51f86a974b3fcbf40b29a776138ab2d31d3a2a6cc5a928",
+      "size": 567666
+    }
+  ]
 }

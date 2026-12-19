@@ -1,0 +1,2 @@
+pack/** -text
+.githooks/* text eol=lf
